@@ -1,4 +1,4 @@
-f5-cccl @ git+https://github.com/f5devcentral/f5-cccl.git@467e6d1e32bea910e3007002c9ed7661768a1be8
+f5-cccl @ git+https://github.com/f5devcentral/f5-cccl.git@6f683decae9cb21bce7c3db05e58bb8fa4fac6c0
 pyinotify==0.9.6
 pyasyncore==1.0.4
 requests==2.33.0
